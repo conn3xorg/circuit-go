@@ -46,6 +46,8 @@ checksums = {
 }
 ```
 
+Treat that as the pattern, not a version to run: 1.26.12 still has [GO-2026-7038](https://osv.dev/vulnerability/GO-2026-7038), excess memory use when `encoding/json/v2` decodes, and the default, 1.27.5, has the fix.
+
 A tarball that doesn't match its checksum fails the apply. Each release gets its own directory, so the new one unpacks beside the old, `go` and `gofmt` move over to it, and `tools` build again with it.
 
 ## What it does
